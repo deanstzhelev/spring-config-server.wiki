@@ -218,3 +218,7 @@ again this is connected to the bootstrap.yml/properties not being used when put 
 
 ## working encrypt/decrypt
 [Encrypt/Decrypt](https://cloud.spring.io/spring-cloud-config/multi/multi__spring_cloud_config_server.html#_encryption_and_decryption)
+
+
+### Sources
+[Sources](https://github.com/deanstzhelev/spring-config-server/wiki/Sources)
