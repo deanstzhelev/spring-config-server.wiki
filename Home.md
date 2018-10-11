@@ -161,6 +161,7 @@ management:
 spring.application.name is used for the {application} wildcard
 spring.cloud.config.uri is the address of the config server
 management.endpoints.web.exposure.include: '*' is set in order to activate refresh and other useful endpoints
+[Sample Client App](https://github.com/deanstzhelev/spring-config-client-employee)
 
 ### Refresh yo self
 In order to refresh a given property you'll need to set @RefreshScope annotation to your Controller
